@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-commit-ai"
+version = "0.1.0"
+description = "Generate secret-sanitized, AI-ready Git commit messages."
+readme = "README.md"
+authors = [{ name = "OpenAI OSS Maintainer" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+git-commit-ai = "git_commit_ai.cli:main"
